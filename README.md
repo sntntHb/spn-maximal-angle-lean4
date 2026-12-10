@@ -1,5 +1,8 @@
 # FORM-20064 — Maximal Angle of $\mathcal{PSD}\sb n + \mathcal{N}\sb n$ and $\mathcal{COP}\sb 4$
 
+[![unsolved-science PR #4890](https://img.shields.io/badge/unsolved--science-PR%20%234890-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4890)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](MaximalAngleSPN.lean)
+
 Formalized resolution of open questions from **Section 3.3** of:
 
 > A. Berman, M. Dür, and N. Shaked-Monderer, *"Open problems in the theory of completely positive and copositive matrices"*, Electronic Journal of Linear Algebra **29** (2015), pp. 46–58. DOI: `10.13001/1081-3810.2943`.
