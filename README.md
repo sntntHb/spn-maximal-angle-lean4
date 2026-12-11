@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4890](https://img.shields.io/badge/unsolved--science-PR%20%234890-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4890)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](MaximalAngleSPN.lean)
+[![Verify Lean 4](https://github.com/sntntHb/spn-maximal-angle-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/spn-maximal-angle-lean4/actions/workflows/verify.yml)
 
 Formalized resolution of open questions from **Section 3.3** of:
 

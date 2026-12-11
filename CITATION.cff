@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-20064 — Maximal Angle of $\\mathcal{PSD}\\sb n + \\mathcal{N}\\sb n$ and $\\mathcal{COP}\\sb 4$"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/spn-maximal-angle-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"

@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20064 — Maximal Angle of $\\mathcal{PSD}\\sb n + \\mathcal{N}\\sb n$ and $\\mathcal{COP}\\sb 4$",
+  "description": "Lean 4 (v4.36.0) resolution of Berman-Dur-Shaked-Monderer (ELA 2015) Section 3.3: theta_max(PSD_n + N_n) = theta_max(PSD_n, N_n) = psi_n for all n >= 2, theta_max(COP_4) = 3pi/4, and theta_max(PSD_5 + N_5)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
